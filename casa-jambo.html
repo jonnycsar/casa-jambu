@@ -201,7 +201,7 @@ body.p3d-lock{overflow:hidden}
   function initPage(){
 (function(){
   var btns=document.querySelectorAll('.seg button');
-  var app=document.getElementById('app'),curLang='de';
+  var app=document.getElementById('app'),curLang='pt';
   document.querySelectorAll('[data-copy-idea]').forEach(function(x){var o=document.querySelector('#pt-ideias img[data-idea="'+x.getAttribute('data-copy-idea')+'"]');if(o)x.src=o.src;});
   document.querySelectorAll('.tabs button').forEach(function(t){t.addEventListener('click',function(){
     var v=t.getAttribute('data-view');app.setAttribute('data-view',v);
@@ -220,7 +220,7 @@ body.p3d-lock{overflow:hidden}
   }
   btns.forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-set'));(window.cjTop?window.cjTop():window.scrollTo(0,0));});});
   
-  set('de');
+  set('pt');
 
   var p3t=document.getElementById('p3d-src');
   function p3(){if(!p3t)return;document.querySelectorAll('iframe[data-p3d]').forEach(function(f){if(f.offsetParent&&!f.getAttribute('srcdoc'))f.srcdoc='<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body>'+p3t.innerHTML+'</body></html>';});}
